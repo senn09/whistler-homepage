@@ -1,0 +1,113 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #1D3557
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    width: 100px;
+}
+
+
+
+
+
+h1, h2 {
+    color: white;
+    padding: 8px 16px;
+    border-radius: 10px;
+}
+
+#hero-title {
+    background-color: #1D3557;
+}
+
+h3, h4, p {
+    color: #1D3557;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+#hero-description{
+    background-color: #457B9D;
+    width: 412px;
+}
+
+
+
+.hero-section {
+    color: white;
+    background-image: url("/images/cwr_ski_roundhouse_tw_bengirardi.webp");
+    background-size: cover;
+    min-height: 350px;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+}
+
+.activities-section {
+    padding: 20px 0;
+    background: linear-gradient(azure, white);
+}
+
+.activites-list {
+    margin: auto;
+    max-width: 800px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.activity {
+    
+    width: 250px;
+}
+
+.activity-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.about-me {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    margin: 50px auto;
+    background-color: #A8DADC;
+    border-radius: 10px;
+    border-bottom: 4px solid #1D3557;
+    
+}
+
+.about-me-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 160px;
+}
+
+#guide-img {
+    width: auto;
+    height: 250px;
+    border-radius: 10px;
+}
